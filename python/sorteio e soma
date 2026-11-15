@@ -1,0 +1,11 @@
+def sorteio(*lista):
+    print('SORTEANDO 5 VALORES NA LISTA: ',end='')
+    print(lista)
+    par=0
+    for n in range(0,5):
+        if lista[n]%2==0:
+            par+=lista[n]
+    print(f'A soma dos valores pares é {par}')
+from random import randint
+valores=(randint(1,10),randint(1,10), randint(1,10),randint(1,10),randint(1,10))
+sorteio(*valores)

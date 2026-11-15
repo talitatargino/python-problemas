@@ -1,0 +1,11 @@
+par=impar=0
+r='S'
+while r=='S':
+    num=int(input('Digite um valor: '))
+    r=str(input('Quer continuar? [S/N] ')).upper()[0]
+    if num!=0:
+        if num%2==0:
+            par+=1
+        else:
+            impar+=1
+print(f'Você digitou {par} número(s) par(es) e {impar} número(s) ímpar(es)')

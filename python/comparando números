@@ -1,0 +1,11 @@
+n1=int(input('Pimeiro valor: '))
+n2=int(input('Segundo valor: '))
+if n1>n2:
+    maior=n1
+    menor=n2
+elif n1==n2:
+    maior=menor=n1
+else:
+    maior=n2
+    menor=n1
+print(f'O maior valor é {maior} e  o menor é {menor}.')

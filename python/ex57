@@ -1,0 +1,19 @@
+somaidade=0
+espectadores=0
+regular=0
+bom=0
+for esp in range(2):
+    idade=int(input('Qual a sua idade? '))
+    somaidade+=idade
+    espectadores+=1
+    avaliação=int(input('''Com qual nota você avaliaria o filme?
+                    [1]Regular
+                    [2]Bom 
+                    [3]Ótimo   '''))
+    if avaliação==1:
+        regular+=1
+    if avaliação==2:
+        bom+=1
+porcentagem=(bom/espectadores)*100
+media=somaidade/espectadores
+print(f'A média das idades é {media}. Ao total {regular} pessoas responderam regular e {porcentagem}% responderam bom.')

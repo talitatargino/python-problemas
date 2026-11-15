@@ -1,0 +1,28 @@
+n = int(input())
+a = list(map(int, input().split())) #1 0 0 1 0
+pos=[]
+
+for i in range(n):
+    if a[i] == 1:
+        pos.append(i + 1) # 1 4
+
+pos.append(n + 1) 
+
+ans = 0
+
+m = len(pos)
+
+for i in range(m):
+    if i == 0:
+        left= pos[i] #1
+    else:
+        left = pos[i] - pos[i - 1]
+
+    if i == m - 1:
+        right = n - pos[i] + 1
+    else:
+        right = pos[i + 1] - pos[i]
+
+    ans += left * right
+
+print(ans)

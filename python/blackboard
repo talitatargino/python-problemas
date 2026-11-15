@@ -1,0 +1,8 @@
+n=int(input())
+for _ in range(n):
+    valores=list(map(int,input().split()))
+    valores.sort()
+    intervalo=max(valores)-min(valores)
+    x=valores[0]+valores[1]
+    intervalo=min(intervalo, x-valores[0])
+    print(intervalo)

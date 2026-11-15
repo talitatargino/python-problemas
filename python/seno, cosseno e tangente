@@ -1,0 +1,6 @@
+import math
+n=int(input('Digite o ângulo que você deseja: '))
+angulo=math.radians(n)
+print(f'O ângulo de {n}° tem SENO de {math.sin(angulo):.2f}')
+print(f'O ângulo de {n}° tem COSSENO de {math.cos(angulo):.2f}')
+print(f'O ângulo de {n}° tem TANGENTE de {math.tan(angulo):.2f}')

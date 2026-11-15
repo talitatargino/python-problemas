@@ -1,0 +1,19 @@
+print('---'*10)
+print('CADASTRE UMA PESSOA')
+print('---'*10)
+m18=0
+h=0
+m20=0
+while True:
+    idade=int(input('Idade: '))
+    if idade>10:
+        m18+=1
+    sexo=str(input('Sexo[F/M]:')).upper().strip()[0]
+    if sexo=='M':
+        h+=1
+    if sexo=='F' and idade>20:
+        m20+=1
+    op=str(input('Quer continuar? [S/N]')).upper().strip()[0]
+    if op=='N':
+        break
+

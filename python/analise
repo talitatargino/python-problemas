@@ -1,0 +1,16 @@
+from datetime import date
+anoatual=date.today().year
+cadastro={}
+while True:
+    cadastro['nome']=str(input('Nome: '))
+    anonascimento=int(input('Ano de nascimento: '))
+    cadastro['idade']=anoatual-anonascimento
+    cadastro['carteira']=int(input('Carteira de Trabalho (0 não tem): '))
+    if cadastro['carteira']==0:
+        break
+    cadastro['anocontratação']=int(input('Ano de contrtação: '))
+    cadastro['salario']=int(input('Salário R$: '))
+    if ['salario']!=0:
+        break
+for k,v in cadastro.items():
+    print(f'O {k} tem o valor {v}')

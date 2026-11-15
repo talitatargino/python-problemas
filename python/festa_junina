@@ -1,0 +1,6 @@
+e=int(input())
+s=int(input())
+l=int(input())
+lojinha=(abs(e-l)+abs(l-s)+abs(s-e))
+supermercado=(abs(e-s)+abs(s-l)+abs(l-e))
+print(min(lojinha,supermercado))

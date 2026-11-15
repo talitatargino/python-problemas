@@ -1,0 +1,20 @@
+def comprime(string):
+    nova_string=string[-1]
+    atual=string[-1]
+    for i in range(len(string)-1,-1,-1):
+        if string[i]!=atual:
+            nova_string+=string[i]
+            atual=string[i]
+    return nova_string
+
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    s = input()
+    resposta=100000
+    for i in range(len(s)):
+        if i!=0 and i!=len(s)-1:
+            a=s[:i]+s[i+1:]
+            possibilidade=len(comprime(a))
+            resposta=min(resposta,possibilidade)
+    print(resposta)

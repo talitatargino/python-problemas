@@ -1,0 +1,14 @@
+from datetime import date
+anoatual=date.today().year
+def vot(anonascimento=0):
+    if (anoatual-anonascimento)>=18 and (anoatual-anonascimento)<70:
+        return True
+    else:
+        return False
+anonascimento=int(input('Em qual ano você nasceu?'))
+if vot(anonascimento):
+    print(f'Com {anoatual-anonascimento} anos. Voto OBRIGATÓRIO!')
+elif (anoatual-anonascimento)>=16 or (anoatual-anonascimento)>70:
+    print(f'Com {anoatual-anonascimento} anos.Voto OPCIONAL!')
+elif (anoatual-anonascimento)<16:
+    print(f'Com {anoatual-anonascimento} anos. Voto NEGADO!')

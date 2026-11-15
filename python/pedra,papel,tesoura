@@ -1,0 +1,49 @@
+print('''SUAS OPÇÕES:
+[0]PEDRA 
+[1]PAPEL
+[2]TESOURA''')
+jog=int(input('Qual a sua jogada? '))
+from time import sleep
+print('-'*20)
+print('JO')
+sleep(1)
+print('KEN')
+sleep(1)
+print('PÔ')
+sleep(1)
+print('-'*20)
+from random import randint
+itens=('Pedra','Papel','Tesoura')
+computador=randint(0,2)
+print(f'O jogador jogou {itens[jog]}')
+print(f'O computador escolheu {itens[computador]}')
+print('-'*20)
+if computador==0:
+    if jog==0:
+        print('EMPATE')
+    elif jog==1:
+        print('Você venceu!!')
+    elif jog==2:
+        print('Você perdeu!!')
+    else:
+        print('Solução inválida. Tente novamente...')
+elif computador==1:
+    if jog==1:
+        print('EMPATE')
+    elif jog==2:
+        print('Você venceu!!')
+    elif jog==0:
+        print('Você perdeu!!')
+    else:
+        print('Solução inválida. Tente novamente...')
+elif computador==2:
+    if jog==2:
+        print('EMPATE')
+    elif jog==0:
+        print('Você venceu!!')
+    elif jog==1:
+        print('Você perdeu!!')
+    else:
+        print('Solução inválida. Tente novamente...')
+else:
+    print('Solução inválida. Tente novamente...')

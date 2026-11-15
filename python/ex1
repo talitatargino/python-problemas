@@ -1,0 +1,5 @@
+lista=[]
+for valor in range(5):
+    n=int(input('digite um valor: '))
+    lista.append(n)
+print(lista)

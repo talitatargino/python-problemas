@@ -1,0 +1,9 @@
+lista=[]
+for n in range(3):
+    n=int(input('Valor: '))
+    lista.append(n)
+    for j in range(3):
+        j=int(input('Valor'))
+        lista.append(j)
+
+print(lista)

@@ -1,0 +1,29 @@
+placa=input()
+c1=False
+c2=False
+c3=False
+c4=False
+c5=False
+c6=False
+if len(placa)==8 or len(placa)==7:
+    if placa[0:3]:
+        c1=True
+    if placa[3]=="-":
+        c2=True
+    if placa[4:8].isnumeric():
+        c3=True
+if len(placa)==7: 
+    if placa[3].isnumeric():
+        c4=True
+    if placa[4].isalpha() :
+        c5=True
+    if placa[5:7].isnumeric() :
+        c6=True
+
+if c1 and c2 and c3 and len(placa)==8:
+    print(1)
+elif c1 and c4 and c5 and c6 and len(placa)==7:
+    print(2)
+else:
+    print(0)
+

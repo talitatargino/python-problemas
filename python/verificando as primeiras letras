@@ -1,0 +1,3 @@
+frase=input('Em qual cidade você nasceu? ')
+frase=frase.upper()
+print(frase[0:5]=='SANTO')

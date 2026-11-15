@@ -1,0 +1,5 @@
+w = int(input("Qual o peso da  melancia?  "))
+if w > 2 and w % 2 == 0:
+    print("SIM")
+else:
+    print("NÃO")

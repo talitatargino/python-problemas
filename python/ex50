@@ -1,0 +1,8 @@
+n=int(input('Quantos quadriláteros? '))
+areas=[]
+for i in range(n):
+    h=float(input('Altura: '))
+    l=float(input('Largura: '))
+    area=h*l
+    areas.append(area)
+print(areas)

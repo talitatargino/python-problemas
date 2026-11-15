@@ -1,0 +1,5 @@
+n1=int(input('Qual valor do início do intevalo? '))
+n2=int(input('Qual o valor do fim do intervalo? '))
+print(f'Entre {n1} e {n2}, temos: ',end='')
+for v in range(n1+1, n2):
+    print(v, end=' ')

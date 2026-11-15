@@ -1,0 +1,11 @@
+x=float(input('Digite um valo para X: '))
+expoente=1
+soma=0
+sinal=1
+for i in range(50):
+    termo=(x**expoente)/expoente
+    soma+=sinal*termo
+    expoente+=2
+    sinal*=-1
+
+print(f'arctan({x}) ≈ {soma}')

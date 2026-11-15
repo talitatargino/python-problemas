@@ -1,0 +1,5 @@
+n=int(input('Quantas pessoas tem na turma? '))
+soma=0
+for p in range(n):
+    idade=int(input(f'Qual a idade da {p+1}º pessoa? '))
+    soma+=idade

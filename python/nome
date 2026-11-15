@@ -1,0 +1,7 @@
+nome=input('Digite o seu nome: ').strip()
+print(f'O seu nome é {nome.upper()}')
+print(f'O seu nome tem {len(nome)-nome.count(' ')} letras')
+print(f'O seu primeiro nome tem {nome.find(' ')} letras') ###NÃO LEMBRAVA DISSO!!!!
+separa=nome.split()
+print(f'O seu primeiro nome é {separa[0]} e tem {len(separa[0])} letras')
+print(f'O seu último nome é {separa[len(separa)-1]} e tem {len(separa[-1])} letras')

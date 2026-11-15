@@ -1,0 +1,9 @@
+frase=str(input('Digite a sua sentença para verificar se é um palíndromo: ')).strip().upper().split()
+junto=''.join(frase)
+inverso=''
+for letra in range(len(junto)-1,-1,-1):
+    inverso+=junto[letra]
+if inverso==junto:
+    print('É um palíndromo.')
+else:
+    print('Não é um palíndromo.')

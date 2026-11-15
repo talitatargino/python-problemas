@@ -1,0 +1,16 @@
+qnt = int(input('Quantas cidades serão avaliadas? '))
+maior=0
+menor=0
+soma=0
+for v in range(qnt):
+    temperatura=int(input(f'Informe a temperatura da cidade {v} em ºC: '))
+    soma+=temperatura
+    if v==0:
+        maior=temperatura
+        menor=temperatura
+    else:
+        if v>maior:
+            maior=temperatura
+        if v<menor:
+            menor=temperatura
+print(f'A menor temperatura é {menor}, a maior é {maior} e a média é {soma/qnt}')

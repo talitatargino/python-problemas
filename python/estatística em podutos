@@ -1,0 +1,28 @@
+print('LOJÃO SUPER BARATÃO')
+total=0
+maisdemil=0
+maisbarato=''
+preçomaisbarato=0
+c=0
+while True:
+    nome=str(input('Nome do produto: '))
+    preço=float(input('Valor do produto: '))
+    total+=preço
+    c+=1
+    if c==1:
+        maisbarato=nome
+        preçomaisbarato=preço
+    else:
+        if preço<preçomaisbarato:
+            preçomaisbarato=preço
+            maisbarato=nome
+    if preço>1000:
+        maisdemil+=1
+    op=str(input('Quer continuar? [S/N] ')).upper()[0]
+    if op=='N':
+        break
+print('-=-'*15)
+print('FIM DO PROGRAMA')
+print(f'O total da compra foi {total}.')
+print(f'Temos {maisdemil} produtos custando mais de 1000.')
+print(f'O produto mais barato foi {maisbarato} custando R${preçomaisbarato}.')

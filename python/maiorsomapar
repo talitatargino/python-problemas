@@ -1,0 +1,12 @@
+n=input()
+valores=list(map(int,input().split()))
+soma=0
+menor_impar=100000000000
+for num in valores:
+    soma+=num
+    if num%2!=0 and num<menor_impar:
+        menor_impar=num
+if soma%2==0:
+    print(soma)
+else:
+    print(soma-menor_impar)

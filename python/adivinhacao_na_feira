@@ -1,0 +1,11 @@
+valores1=list(input().split())
+resul1=int(input())
+valores2=list(input().split())
+resul2=int(input())
+a=int(valores1[1])
+b=int(valores1[2])
+c=int(valores2[1])
+d=int(valores2[2])
+y=(resul1*c-resul2*a)/(b*c-d*a)
+x=(resul1-b*y)/a
+print(f'! {int(x)} {int(y)}')

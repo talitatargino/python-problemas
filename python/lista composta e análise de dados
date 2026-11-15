@@ -1,0 +1,23 @@
+listanome=[]
+listapeso=[]
+c=0
+pesonmin=pesomax=0
+while True:
+    nome=str(input('Nome: ')).title()
+    c+=1
+    peso=float(input('Peso: '))
+    op=str(input('Quer continuar? [S/N]')).upper()[0]
+    listanome.append(nome)
+    listapeso.append(peso)
+    if op=='N':
+        break
+print(f'A todo você cadastrou {c} pessoas.')
+print(f'O peso mínimo é de {min(listapeso)}kg. Peso de ',end='')
+for c in range(0,len(listanome)):
+    if listapeso[c]==min(listapeso):
+        print(listanome[c])
+print(f'O peso máximo é {max(listapeso)}kg. Peso de ',end='')
+
+for a in range(0,len(listanome)):
+    if listapeso[a]==max(listapeso):
+        print(listanome[a])

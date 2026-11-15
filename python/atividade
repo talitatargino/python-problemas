@@ -1,0 +1,32 @@
+n, tam = input().split()
+n = int(n)
+tam = int(tam)
+
+v = []
+
+for i in range(n):
+    s = input()
+    if len(s) <= tam:
+        v.append(s)
+
+print(*sorted(v))
+print(*sorted(v, reverse=True))
+print('EXPLICAÇÃO: já que o ordenamento é de strings, em uma sequência elas estão em ordem alfabética que seria a crescente e em uma contrária que seria a decrescente.Além disso a variável "tam" limita o tamanho das strings a um valor de entrada.')
+#Exemplo de entrada:
+#4 3
+#ana
+#paralelepipedo
+#escola
+#uva
+##Exemplo de saída:
+#['Ana', 'uva'] crescente; 2 strings são excluídas por não  terem o tamanho requerido.
+#['uva', 'Ana'] 
+
+##Exemplo de entrada:
+#3 6
+#escola
+#talita
+#casaco
+##Exemplo de saída:
+#['casaco', 'escola', 'talita'] ->alfabeticamente crescente
+#['talita', 'escola', 'casaco'] ->alfabeticamente decrescente

@@ -1,0 +1,8 @@
+nome=str(input('\033[44mQual é o seu nome? \033[m '))
+if nome=='Talita':
+    print('\033[34mQue nome bonito!\033[m')
+elif nome=='Maria' or nome=='João':
+    print('\033[34mQue nome comum!\033[m ')
+else:
+    print('\033[34mQue nome normal!\033[m')
+print(f'Tenha um bom dia, {nome}')

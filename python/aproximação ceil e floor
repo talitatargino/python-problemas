@@ -1,0 +1,6 @@
+n=int(input('Digite um valor: '))
+from math import sqrt,floor, ceil
+raiz=sqrt(n)
+print(f'A raiz de {n} é {raiz:.2f}')
+print(f'A raiz de {n} é {ceil(raiz)}')
+print(f'A raiz de {n} é {floor(raiz)}')

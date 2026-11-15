@@ -1,0 +1,6 @@
+n=int(input('Quantos termos a P.A terá? '))
+a1=int(input('Qual o valor de a1? '))
+r=int(input('Qual a razão? '))
+an=a1+(n-1)*r
+for v in range(a1, an+1,r):
+    print(v)

@@ -1,0 +1,16 @@
+print('--'*20)
+print('SEQUÊNCIA DE FIBONACCI'.center(40))
+print('--'*20)
+n=int(input('Quantos termos você quer mostrar? '))
+a1=0
+a2=1
+cont=3
+print(0, end=' ')
+print(1 , end=' ')
+while cont<=n:
+    a3=a1+a2
+    cont+=1
+    print(  a3, end=' ')
+    a1=a2
+    a2=a3
+print('FIM')

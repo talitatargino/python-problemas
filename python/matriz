@@ -1,0 +1,16 @@
+n=int(input()) #linhas
+seq=list(map(int,input().split())) #valores
+h=max(seq) 
+matriz=[[0 for j in range(n)]for i in range(h)]
+for i in range(n):
+    valor=seq[i]
+    soma=0
+    for j in range(h-1,-1,-1):
+        if soma==valor:
+            break
+        matriz[j][i]=1
+        soma+=1
+for l in range(h):
+    for c in range(n):
+        print(f'{matriz[l][c]}',end=' ')
+    print()

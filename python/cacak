@@ -1,0 +1,10 @@
+n=int(input())
+import math
+for _ in range(n):
+    a,b,c=map(int,input().split())
+    menor = b*(b+1)//2
+    maior= b*(2*a-b+1)//2
+    if menor<=c<=maior:
+        print('YES')
+    else:
+        print('NO')

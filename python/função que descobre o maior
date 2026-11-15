@@ -1,0 +1,15 @@
+from time import sleep
+def analise(*valores):
+    print('-=-'*20)
+    print('Analisando os valores passados...')
+    sleep(2)
+    print(*valores)
+    sleep(1)
+    print(f'Foram informados {len(valores)} valores ao todo')
+    sleep(1)
+    print(f'O maior valor informado foi {max(valores)}')
+    sleep(1)
+
+analise(1,2,3,4)
+analise(1)
+analise(0)

@@ -1,0 +1,11 @@
+lista=[]
+for c in range(0,5):
+    num=int(input('Digite um valor: '))
+    if c==0 or num>lista[-1]:
+        lista.append(num)
+    else:
+        for y in lista:
+            if y>=num:
+                lista.insert(lista.index(y),num)
+                break
+print(f'Os valores digitados foram {lista}')

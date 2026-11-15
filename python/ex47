@@ -1,0 +1,13 @@
+valores=[]
+maior=menor=0
+for valor in range(0,10):
+    n=int(input(f'Digite o {valor+1}º valor: '))
+    valores.append(n)
+    if valor == 0: 
+        maior = menor = n
+    else:
+        if n > maior:
+            maior = n
+        if n < menor:
+            menor = n
+print(f'O maior valor é {maior} e menor valor é {menor}')

@@ -1,0 +1,7 @@
+t=int(input())
+quartos=0
+for _ in range(t):
+    a,b=map(int,input().split())
+    if b-a>=2:
+        quartos+=1
+print(quartos)

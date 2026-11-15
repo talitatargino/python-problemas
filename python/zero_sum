@@ -1,0 +1,13 @@
+t = int(input())
+
+for _ in range(t):
+    n = int(input())
+    string = list(map(int, input().split()))
+
+    a = string.count(-1)
+    if (n//2)%2==a%2 and n%2==0:
+        print('YES')
+    else:
+        print('NO')
+        
+    

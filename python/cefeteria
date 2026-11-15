@@ -1,0 +1,23 @@
+a=float(input()) 
+b=float(input()) 
+c=float(input()) 
+d=float(input())
+Resultado=False
+cafe=0
+cafe_max=c-a 
+cafe_min=c-a
+possib=[]
+while True:
+    if cafe+d>cafe_max:
+        break
+    cafe+=d
+    leite=c-cafe
+    if leite>=a and leite<=b:
+        Resultado=True
+if cafe==0:
+    Resultado=False
+if Resultado:
+    print('S')
+else:
+    print("N")
+

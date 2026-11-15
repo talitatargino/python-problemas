@@ -1,0 +1,12 @@
+lanche=('Hambúrguer', 'Suco', 'Pizza', 'Pudim')
+for cont in range(0, len(lanche)):
+    print(lanche[cont])
+for posiçao,comida in enumerate(lanche):
+    print(f'Eu vou comer {comida} na posição {posiçao}')
+print(sorted(lanche))
+
+a=(7,8,3)
+b=(2,9,6,5,0)
+c=a+b
+print(c.count(5))
+print(c.index(0))

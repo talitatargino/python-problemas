@@ -1,0 +1,13 @@
+lista=[]
+maior=menor=0
+for valor in range(10):
+    idade=int(input("Digite a idade: "))
+    if valor==0:
+        maior=idade
+        menor=idade
+    else:
+        if idade>maior:
+            maior=idade
+        elif idade<menor:
+            menor=idade
+print(f'A maior altura da lista é {maior} e a menor é {menor}')

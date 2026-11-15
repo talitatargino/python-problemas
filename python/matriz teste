@@ -1,0 +1,24 @@
+matriz=[[0,0,0],[0,0,0],[0,0,0]]
+s=0
+primcoluna=[]
+par=0
+for l in range(0,3):
+    for c in range(0,3):
+        num=int(input(f'Digite um valor para {l}x{c}: '))
+        matriz[l][c]=num
+        s+=num
+        if num%2==0:
+            par+=1
+for l in range(0,3):
+    for c in range(0,3):
+        print(f'[{matriz[l][c]:^4}]',end=' ')
+    print()
+
+print(f'A soma dos valores é {s}')
+print(f'Os valores da primeira coluna são: ',end='')
+for valor in range(0,3):
+   print( matriz[valor][0], end=' ')
+print(f'\nOs valores da última coluna são: ',end='')
+for valor in range(0,3):
+    print(matriz[valor][len(matriz)-1], end=' ')
+print(f'\nNa matriz existem {par} números pares.')

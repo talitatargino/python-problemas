@@ -1,0 +1,50 @@
+class ContaBancária:
+    #Criando atributos...
+    def __init__(self, nome_do_titular,saldo):
+        self.nome_do_titular=nome_do_titular
+        self.saldo=saldo
+    #Criando um método...
+    def sacar(self, valor):
+        if valor>self.saldo:
+            print("Saldo insuficiente!!")
+        else:
+            self.saldo-=valor
+            print(f'Saque de : R${valor};Saldo de : R${self.saldo}')
+#Criando um objeto...
+conta=ContaBancária("Talita", 900)
+
+#Implementado...
+conta.sacar(200)
+
+#Com o INIT:
+class Aluno:
+    def __init__(self,nome,idade):
+        self.nome=nome
+        self.idade=idade
+aluno1=Aluno("Ana",19)
+aluno2=Aluno("Bruno",20)
+print(aluno1.nome, aluno1.idade)
+
+#Sem o INIT:
+class Alunoo:
+    pass
+alunoA=Alunoo()
+alunoA.nome="Ana"
+alunoA.idade=18
+
+alunoB=Alunoo()
+alunoB.nome="Bruno"
+alunoB.idade=20
+
+#Com o RETURN:
+class Retangulo:
+    def __init__(self,largura,altura):
+        self.largura=largura
+        self.altura=altura
+    def area(self):
+        return self.largura*self.altura
+    def perimetro(self):
+        return 2*(self.largura+self.altura)
+ri=Retangulo(3,4)
+print(ri.area())
+print(ri.perimetro())

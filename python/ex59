@@ -1,0 +1,4 @@
+n=int(input('Digite um numero ente1 e 10 para gerar sua tabuada: '))
+print(f'TABUADA DE {n}')
+for v in range(1,11):
+    print(f'{n}x{v}={v*n}')

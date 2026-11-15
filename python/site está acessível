@@ -1,0 +1,9 @@
+import urllib
+import urllib.request
+try:
+    site=urllib.request.urlopen('https://www.example.com')
+except urllib.error.URLError as erro:
+    print('DEU ERRO! O site não está acessível no momento.')
+    print('Motivo:', erro.reason)
+else:
+    print('Tudo ok! Consegui acessar o site normalmente.')

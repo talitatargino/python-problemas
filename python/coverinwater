@@ -1,0 +1,10 @@
+t = int(input())
+for i in range(t):
+    n=int(input())
+    string=input()
+    if "..." in string:
+        print(2)
+    else:
+        print(string.count("."))
+
+    

@@ -1,0 +1,20 @@
+aprovados=[]
+recuperação=[]
+reprovados=[]
+
+for nota in range(3):
+    aluno={
+    'nome':str(input(f'Qual nome do {nota+1}º aluno?')),
+    'n1':int(input(f'Qual a nota do aluno {nota+1} na primeira avaliação?')),
+    'n2':int(input(f'Qual a nota do aluno {nota+1} na  segunda avaliação?')),
+    'n3':int(input(f'Qual a nota do aluno {nota+1} na terceira avaliação?'))}
+    aluno['média']= (aluno['n1']+aluno['n2']+aluno['n3'])/3
+    if aluno ['média']>=7:
+        aprovados.append(aluno['nome'])
+    elif aluno['média']<5:
+        reprovados.append(aluno['nome'])
+    else:
+        recuperação.append(aluno['nome'])
+print(f'Os alunos aprovados foram: {aprovados}')
+print(f'Os alunos reprovados foram: {reprovados}')
+print(f'Os alunos de recuperação foram: {recuperação}')

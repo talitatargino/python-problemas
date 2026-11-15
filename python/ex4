@@ -1,0 +1,5 @@
+soma=0
+for n in range(10):
+    n=int(input('Valor: '))
+    soma+=n**2
+print(soma)

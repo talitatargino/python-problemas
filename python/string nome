@@ -1,0 +1,2 @@
+nome=str(input('Qual é o seu nome? ')).strip().upper()
+print('O seu nome tem Silva nele? {}'. format('SILVA' in nome))

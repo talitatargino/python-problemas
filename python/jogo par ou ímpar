@@ -1,0 +1,14 @@
+lista=[]
+par=[]
+impar=[]
+for n in range (1,8):
+    num=int(input(f'Digite o {n}º valor: ')) 
+    lista.append(num)
+    if num%2==0:
+        par.append(num)
+    else:
+        impar.append(num)
+par.sort()
+impar.sort(reverse=True)
+print(f'Os valores pares digitados foram {par}')
+print(f'Os valores ímpares digitados foram {impar}')

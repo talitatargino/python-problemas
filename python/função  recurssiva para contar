@@ -1,0 +1,14 @@
+def contagem(lista):
+    if lista ==[]:
+        return 0
+    else:
+        return 1+ contagem(lista[1:])
+print(contagem([4,3,9]))
+
+def somar(lista):
+    if lista == []:
+        return 0
+    else:
+        return lista[0] + sum(lista[1:])
+
+print(somar([4, 3, 9]))

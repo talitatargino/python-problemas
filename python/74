@@ -1,0 +1,22 @@
+a=list(input())
+b=list(input())
+n=int(input())
+for i in range(n):
+    e=input().split()
+    if e[0]=='1':
+        for o in range(int(e[1])):
+            for j in e[2]:
+                a.append(j)
+    elif e[0]=='2':
+        for o in range(int(e[1])):
+            for j in e[2]:
+                b.append(j)
+    else:
+        a.sort()
+        b.sort()
+        if a==b:
+            print("EMPATE")
+        elif a<b:
+            print("ADA")
+        else:
+            print("PY")

@@ -1,0 +1,12 @@
+def buscamenor(arr):
+    menor=arr[0]
+    menor_indice=0
+    for i in range (0, len(arr)):
+        if arr[i]<menor:
+            menor=arr[i]
+            menor_indice=i
+        return menor
+
+
+numeros=[1,56,34,0,109]
+print(buscamenor(numeros))

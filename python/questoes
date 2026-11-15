@@ -1,0 +1,29 @@
+def ler_dados():
+    nomes=[]
+    questoes=[]
+    while True:
+        soma=0
+        entrada=input()
+        if entrada=="**":
+            break
+        nomes.append(entrada)
+        while True:
+            entrada=input()
+            if entrada=="*":
+                break
+            soma+=int(entrada)
+        questoes.append(soma)
+    return nomes,questoes
+def imprimir(nomes,questoes):
+    print('Relatório de novas questões:')
+    print()
+    for i in range(len(nomes)):
+        print(f'{nomes[i]}: {questoes[i]}')
+        total+=questoes[i]
+    print('---')
+    print(f'Total de novas questões: {total}')
+def main():
+    nomes,questoes=ler_dados()
+    imprimir(nomes,questoes)
+main()
+ 

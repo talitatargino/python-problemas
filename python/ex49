@@ -1,0 +1,6 @@
+valores=[]
+for n in range(10):
+    n=int(input('Digite um valor: '))
+    if n>0 and n%2==0 and n<1000:
+        valores.append(n)
+print(f'Os valores pares,positivos e menores que 1000, são: {valores}')

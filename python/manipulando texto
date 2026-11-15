@@ -1,0 +1,11 @@
+frase='Curso em Video Python'
+print(frase[:21:3])
+print(len(frase))
+print(frase.count('o'))
+print(frase.count('o',0,13))
+print(frase.find('deo'))
+print(frase.find('android'))
+print('Curso' in frase)
+print(frase.upper().count('O'))
+print(len(frase.strip()))
+print(frase.split())

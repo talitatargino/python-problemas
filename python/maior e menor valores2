@@ -1,0 +1,16 @@
+num=int(input('Digite um número: '))
+maior=menor=num
+op=str(input('Quer continuar? [S/N] ')).upper().strip()[0]
+cont=num
+qnt=1
+while op=='S':
+    num=int(input('Digite um número: '))
+    cont+=num
+    qnt+=1
+    if num>maior:
+        maior=num
+    if num<menor:
+        menor=num
+    op=str(input('Quer continuar? [S/N] ')).upper().strip()[0]
+print(f'Você digitou {qnt} números e a média foi {cont/qnt}')
+print(f'O menor valor foi {menor} e o maior foi {maior}.')

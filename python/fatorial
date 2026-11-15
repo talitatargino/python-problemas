@@ -1,0 +1,6 @@
+num=int(input('Digite um número para ver o seu fatorial: '))
+fat=1
+for n in range (num, 1, -1):
+    print(f'{n} x',end=' ')
+    fat*=n
+print(f'1={fat}')

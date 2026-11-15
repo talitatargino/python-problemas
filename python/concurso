@@ -1,0 +1,11 @@
+n,k=map(int,input().split())
+notas=list(map(int,input().split()))
+c=max(notas)
+criterio_atendido=0
+cont=0
+while cont<k:
+    valor=max(notas)
+    criterio_atendido=valor
+    cont+=1
+    notas.remove(valor)
+print(criterio_atendido)

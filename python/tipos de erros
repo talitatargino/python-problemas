@@ -1,0 +1,18 @@
+print('-'*30)
+print('MENU PRINCIPAL'.center(30))
+print('-'*30)
+print('''
+1-Ver pessoas cadastradas
+2-Cadastrar novas pessoas
+3-Sair do sistema''')
+while True:
+    try:
+        op=int(input('Qual a sua opção: '))
+    except ValueError:
+        print('ERRO!Por favor digite uma solução inteira válida.')
+    else:
+        if op not in [1,2,3]:
+            print('ERRO!Não existe essa opção.')
+        else:
+            print(f'Opção {op}')
+            break

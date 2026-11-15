@@ -1,0 +1,19 @@
+n,x=map(int,input().split())
+intervalos=[]
+for _ in range(n):
+    a,b=map(int,input().split())
+    intervalos.append((a-b,a+b))
+intervalos.sort()
+alcance=0
+resultado=False
+for inicio,fim in intervalos:
+    if inicio>alcance:
+        break
+    if fim>alcance:
+        alcance=fim
+    if alcance>=x:
+        print('S')
+        resultado=True
+        break
+if not resultado:
+    print('N')

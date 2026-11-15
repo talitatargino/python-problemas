@@ -1,0 +1,15 @@
+def pesquisa_binaria(lista, valor):
+    baixo=0
+    alto=len(lista)-1
+    while baixo<=alto:
+        meio=(baixo+alto)//2
+        chute=lista[meio]
+        if chute==valor:
+            return meio+1
+        if chute<valor:
+            baixo=meio+1
+        if chute>valor:
+            alto=meio-1
+seq=[2,3,4,8,10]
+num=4
+print(pesquisa_binaria(seq,num))

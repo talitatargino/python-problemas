@@ -1,0 +1,32 @@
+n=int(input())
+for i in range(n):
+    s=input()
+    if s[-2:] in ['00', '25', '50', '75']:
+        print(0)
+    else:
+        indices={'0':[],'5':[],'2':[],'7':[]}
+        for i in range(len(s)):
+            if s[i] in indices:
+                indices[s[i]].append(i)
+        resposta=100000
+        if len(indices['0'])>1:
+            resposta=min(indices['0'][-1]-indices['0'][-2]-1+len(s)-max(indices['0'][-1],indices['0'][-2])-1,resposta)
+        if len(indices['2'])>0 and len(indices['5'])>0:
+            p2 = indices['5'][-1]
+            for p1 in reversed(indices['2']):
+                if p1 < p2:
+                    resposta = min(resposta,(p2 - p1 - 1) + (len(s) - p2 - 1))
+                    break
+        if len(indices['7'])>0 and len(indices['5'])>0:
+            p2 = indices['5'][-1]
+            for p1 in reversed(indices['7']):
+                if p1 < p2:
+                    resposta = min(resposta,(p2 - p1 - 1) + (len(s) - p2 - 1))
+                    break
+        if len(indices['5'])>0 and len(indices['0'])>0:
+            p2 = indices['0'][-1]
+            for p1 in reversed(indices['5']):
+                if p1 < p2:
+                    resposta = min(resposta,(p2 - p1 - 1) + (len(s) - p2 - 1))
+                    break
+        print(resposta)

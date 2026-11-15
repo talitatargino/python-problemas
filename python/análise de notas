@@ -1,0 +1,11 @@
+geral={}
+geral['nome']=str(input('Nome: ')).title()
+geral['média']=float(input('Médias: '))
+for k, v in geral.items():
+    print(f'-O {k} é igual a {v}')
+if geral['média']>=7:
+    print('Situação é igual a apovado.')
+elif 7>geral['média']>=5:
+    print('A situação é reculperação.')
+else:
+    print('A situação é igual a Reprovado.')

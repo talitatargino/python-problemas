@@ -1,0 +1,2 @@
+string='101011'
+print(string.find('1'))

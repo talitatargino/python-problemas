@@ -1,0 +1,12 @@
+vogais= 'A', 'E', 'I', 'O', 'U'
+palavras=('aprender', 'python', 'mouse', 'estudo', 'nini')
+for palavra in palavras:
+    print(f'Na palavra {palavra.upper()} temos: ',end='')
+    for letra in palavra:
+        if letra.upper() in vogais:
+            print(letra, end=' ')
+    print()
+
+print()
+for letra in 'python':
+    print(letra)

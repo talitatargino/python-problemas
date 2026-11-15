@@ -1,0 +1,43 @@
+n=int(input())
+cont=0
+while cont<n:
+    entr=input()
+    tem_letras=False
+    for caractere in entr:
+        if caractere.isalpha():
+            tem_letras=True
+            break
+    tem_num=False
+    for caractere in entr:
+        if caractere.isnumeric():
+            tem_num=True
+            break
+    req_ordem=True
+    for i in range(len(entr)-1):
+        if entr[i].isalpha() and entr[i+1].isnumeric():
+            req_ordem=False
+            break
+
+    letras=[]
+    numeros=[]
+    for caractere in entr:
+        if caractere.isalpha():
+            letras.append(caractere)
+        elif caractere.isnumeric():
+            numeros.append(caractere)
+    
+    req_ord_let=True
+    for i in range(len(letras)-1):
+        if ord(letras[i+1])<ord(letras[i]):
+            req_ord_let=False
+            break
+    req_ord_num=True
+    for i in range(len(numeros)-1):
+        if numeros[i+1]<numeros[i]:
+            req_ord_num=False
+            break
+    if len(entr)>10 and tem_letras and tem_num and req_ordem and req_ord_let and req_ord_num:
+        print('S')
+    else:
+        print('N')
+    cont+=1

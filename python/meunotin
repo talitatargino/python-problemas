@@ -1,0 +1,14 @@
+def remove(lista):
+    nova = []
+
+    for elemento in lista:
+        repetida = False
+
+        for i in range(len(nova)):
+            if nova[i] == elemento:
+                repetida = True
+
+        if repetida == False:
+            nova.append(elemento)
+
+    return nova

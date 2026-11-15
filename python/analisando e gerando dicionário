@@ -1,0 +1,14 @@
+def notas(*num, sit):
+    r={}
+    r['total']=len(num)
+    r['maior']=max(num)
+    r['menor']=min(num)
+    r['media']=sum(num)/len(num)
+    if sit:
+        if r['media']<7:
+            r['resultado']='DESFAVORAVEL'
+        else:
+            r['resultado']='FAVORÁVEL'
+    return r  ##### LEMBRAR DESSE RETURN R!!!!
+
+print(notas(8,9,6,3,sit=True))

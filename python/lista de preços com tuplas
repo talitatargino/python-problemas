@@ -1,0 +1,16 @@
+print('-'*60)
+print('LISTAGEM DE PREÇOS'.center(60))
+listagem= ('Lápis', 1.75,
+          'Borracha', 2, 
+          'caderno', 15.90,
+          'estojo', 25,
+          'transferidor', 4.2,
+          'compasso',9.99,
+          'mochila', 120.32,
+          'canetas', 22.30,
+          'livro', 34.90)
+for n in range(0,len(listagem)):
+    if n%2==0:
+        print(f'{listagem[n]:.<30}', end=' ')
+    else:
+        print(f'R${listagem[n]:.2f}')

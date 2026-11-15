@@ -1,0 +1,4 @@
+dados={'nome': 'Maria', 'idade': 18}
+print(dados.keys())
+print(dados.values())
+print(dados.items())

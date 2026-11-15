@@ -1,0 +1,28 @@
+n=int(input())
+p=int(input())
+k=int(input())
+
+criancas=[]
+
+for i in range(1,n+1):
+    if i!=p:
+        criancas.append(i)
+if p==n:
+    indice =0
+else:
+    indice =p-1
+
+cont=0
+
+while True:
+    cont += 1
+    if cont == k:
+        if indice == len(criancas)-1:
+            print(criancas[0])
+        else:
+            print(criancas[indice+1])
+
+        break
+    indice += 1
+    if indice == len(criancas):
+        indice = 0

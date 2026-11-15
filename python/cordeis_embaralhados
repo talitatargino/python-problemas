@@ -1,0 +1,15 @@
+p1=input()
+p2=input()
+c=0
+lista=[]
+for letra in p2:
+    lista.append(letra)
+for a in p1:
+    if a in lista:
+        lista.remove(a)
+    else:
+        print('NAO')
+        break
+else:
+    print('SIM')
+#o else ligado ao for só executa se o for terminar sem o break

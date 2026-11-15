@@ -1,0 +1,12 @@
+a=int(input('A: '))
+b=int(input('B: '))
+resultado=1
+cont=0
+while cont<b:
+    resultado*=a
+    cont+=1
+print(resultado)
+
+##OU
+for i in range(b):
+    resultado *= a

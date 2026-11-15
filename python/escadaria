@@ -1,0 +1,22 @@
+n=int(input())
+a = list(map(int, input().split()))
+b=a[:]
+indices=[]
+for i in range (n):
+    if a[i]!=-1:
+        indices.append(i)
+#Primeiro altero da esquerda para direitaa na lista a
+for i in range(indices[0],n):
+    if a[i]==-1:
+        a[i]=a[i-1]+1
+
+for i in range(indices[-1],-1,-1):
+    if b[i]==-1:
+        a[i]=min(a[i],a[i+1]+1)
+
+if indices[0]!=0:
+    for i in range(indices[0],0,-1):
+        a[i-1]=a[i]+1
+for v in a:
+    print(v ,end=' ')
+

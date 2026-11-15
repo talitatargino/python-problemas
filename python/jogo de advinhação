@@ -1,0 +1,13 @@
+print('-=-'*20)
+from time import sleep
+print('\033[31;46mVou pensar em um número entre 0 e 5. Tente adivinhar...\033[m')
+print('-=-'*20)
+from random import randint
+computador=randint(1,5)
+jogador=int(input('Em qual número eu pensei? '))
+print('\033[43mPROCESSANDO...\033[m')
+sleep(3)
+if computador==jogador:
+    print(f'\033[32mVocê GANHOU! Nós 2 pensamos no número {jogador}\033[m')
+else:
+    print(f'\033[31mVocê PERDEU! Eu pensei no número {computador}\033[m')

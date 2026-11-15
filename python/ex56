@@ -1,0 +1,12 @@
+n=1
+d=1
+termo=0
+qnt=int(input('Quantos valores deseja somar? '))
+for num in range(qnt):
+    termo+=n/d
+    print(n,'/',d,  end=' ')
+    if num<qnt-1:
+        print('+', end=' ')
+    n+=1
+    d+=2
+print(f'= {termo:.4f}')

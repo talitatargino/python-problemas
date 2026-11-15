@@ -1,0 +1,12 @@
+from datetime import date
+ano_nascimento=int(input('Em qual ano você nasceu? '))
+ano_atual=date.today().year
+idade=ano_atual-ano_nascimento
+print(f'Quem nasceu em {ano_nascimento} tem {idade} anos.')
+if idade<18:
+    print(f'Ainda falta(m) {18-idade} ano(s) para o seu alistamento que será em {ano_nascimento+18}')
+elif idade==18:
+    print('Seu alistamento é esse ano.')
+elif idade>18:
+    print(f'Você devia ter se alistado há {idade-18} anos')
+    print(f'Seu alistameno foi em {ano_nascimento+18}')

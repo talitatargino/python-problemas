@@ -1,0 +1,19 @@
+n=int(input())
+for _ in range(n):
+    n,k=map(int,input().split())
+    valores=list(map(int,input().split()))
+    i=0
+    j=(n*k)
+    m= (n+1)//2
+    antes= m-1 #quantidade
+    depois= n-m+1
+    soma=0
+    while(i<k):
+        i+=1
+        j-=depois
+        soma+=valores[j]
+    print(soma)
+
+
+    
+

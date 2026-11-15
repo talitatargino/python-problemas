@@ -1,0 +1,9 @@
+def faz_xnor(a ,b):
+    if (a==0 and b==0):
+        return str(1&(a^b))
+    else:
+        return faz_xnor(a>>1, b>>1)+ str(1& (a^b))
+n = int(input())
+for _ in range(n):
+    a ,b = map(int,input().split())
+    print(int(faz_xnor(a,b),2))

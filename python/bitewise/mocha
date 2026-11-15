@@ -1,0 +1,8 @@
+n = int(input())
+for i in range(n):
+    t = int(input())
+    seq= list(map(int,input().split()))
+    ans=seq[0]
+    for elemento in seq:
+        ans = ans& elemento
+    print(ans)

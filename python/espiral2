@@ -1,0 +1,16 @@
+n = int(input())
+for _ in range(n):
+    a, b = map(int, input().split())
+    camada = max(a, b)
+    maximo = camada*camada
+    minimo = (camada-1) * (camada-1)
+    if camada%2 == 0:
+        if a >= b:
+            print(maximo-b+1)
+        else:
+            print(minimo+a)
+    else:
+        if b >= a:
+            print(maximo-a+1)
+        else:
+            print(minimo+b)

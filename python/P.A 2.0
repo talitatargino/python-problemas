@@ -1,0 +1,10 @@
+print('GERADOR DE PA')
+a1=int(input('Primeiro termo: '))
+r=int(input('Razão: '))
+c=1
+n=int(input('Quantos termos: '))
+termo=a1
+while c<=n:
+    print(termo, end=' ')
+    c+=1
+    termo+=r

@@ -1,0 +1,28 @@
+print('-=-'*10)
+print('VAMOS JOGAR PAR OU ÍMPAR')
+print('-=-'*10)
+venc=0
+while True:
+    jog=int(input('Diga um valor: '))
+    from random import randint
+    comp=randint(0,10)
+    op=str(input('Par ou ímpar? ')).upper().strip()
+    soma=jog+comp
+    print(f'Você jogou {jog} e o computador {comp}. Total de {soma} deu ', end='')
+    if soma%2==0:
+       print('par')
+    else:
+       print('ímpar')
+    if op=='PAR' and soma%2==0 :
+        print('-'*10)
+        print('VOCÊ VENCEU! ')
+        venc+=1
+    elif op=='ÍMPAR' and soma%2!=0:
+        print('-'*10)
+        print('VOCÊ VENCEU!')
+        venc+=1
+    else:
+      print('-'*10)
+      print('VOCÊ PERDEU!')
+      break
+print(f'GAMER OVER!! Você venceu {venc} vez(es).')

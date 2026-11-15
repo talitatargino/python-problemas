@@ -1,0 +1,12 @@
+num=int(input('Digite um valor inteiro: '))
+print('''Escolha uma das bases a seguir para conversão:
+[0]BASE BINÁRIA
+[1]BASE OCTAL
+[2]BASE HEXADECIMAL''')
+opçao=int(input('A sua opção escolhida foi: '))
+if opçao==0:
+    print('O valor convertido para a base  binária é {}'.format(bin(num)[2:]))
+if opçao==1:
+    print('O valor convertido para a base octal é {}'.format(oct(num)[2:]))
+if opçao==2:
+    print('O valor convertido para a base hexadecimal é {}'.format(hex(num)[2:]))

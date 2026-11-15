@@ -1,0 +1,15 @@
+from datetime import date
+anoatual=date.today().year
+maioridade=0
+menor=0
+c=0
+for n in range (0,10):
+    anonascimento=int(input('Em qual ano você nasceu? '))
+    c+=1
+    idade=anoatual-anonascimento
+    if idade>=18:
+        maioridade+=1
+    else:
+        menor+=1
+
+print(f'Ao todo foram cadastradas {c} pessoas, sendo {maioridade} pessoas maiores de 18 ano e {menor} pessoas  menores')
