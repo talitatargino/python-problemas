@@ -1,5 +1,0 @@
-print('GERADOR DE PA')
-a1=int(input('Pimeiro termo: '))
-r=int(input('Razão: '))
-for a in range(a1, a1+10*r, r):
-    print(a, end=' ')
